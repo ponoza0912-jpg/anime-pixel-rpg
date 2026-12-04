@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#15152b">
+  <title>Anime Pixel RPG — Auto Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PIXEL ARENA</p>
+        <h1>Anime Pixel RPG</h1>
+      </div>
+      <div class="stage-box"><span>ด่าน</span><strong id="stage">1</strong></div>
+    </header>
+
+    <section class="arena panel" aria-label="สนามต่อสู้">
+      <div class="arena-heading">
+        <span>ทีมผู้กล้า</span><span class="vs">VS</span><span>ทีมศัตรู</span>
+      </div>
+      <div class="battlefield">
+        <div id="hero-team" class="team hero-team"></div>
+        <div class="battle-divider"></div>
+        <div id="enemy-team" class="team enemy-team"></div>
+        <div id="battle-message" class="battle-message">การต่อสู้กำลังจะเริ่ม!</div>
+      </div>
+      <div class="battle-footer">
+        <span id="battle-status">กำลังเตรียมทีม...</span>
+        <span id="timer">00:00</span>
+      </div>
+    </section>
+
+    <section class="roster panel">
+      <div class="section-title">
+        <div><p class="eyebrow">YOUR SQUAD</p><h2>ทีมของเรา <small>4 / 4</small></h2></div>
+        <button id="auto-toggle" class="small-btn">หยุดอัตโนมัติ</button>
+      </div>
+      <div id="skill-list" class="skill-list"></div>
+    </section>
+
+    <section class="controls">
+      <button id="restart" class="secondary-btn">เริ่มด่านใหม่</button>
+      <button id="next-stage" class="primary-btn" disabled>ด่านถัดไป →</button>
+    </section>
+    <p class="hint">ระบบต่อสู้อัตโนมัติ • เกจเต็มแล้วใช้สกิลเอง • ทุก 10 ด่านมีบอส</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
